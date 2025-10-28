@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/lachl/Documents/SODA/sodadrink/src/slices/Carousel/index.tsx"],"sourcesContent":["import { FC } from \"react\";\nimport { Content } from \"@prismicio/client\";\nimport { SliceComponentProps } from \"@prismicio/react\";\n\n/**\n * Props for `Carousel`.\n */\nexport type CarouselProps = SliceComponentProps<Content.CarouselSlice>;\n\n/**\n * Component for \"Carousel\" Slices.\n */\nconst Carousel: FC<CarouselProps> = ({ slice }) => {\n  return (\n    <section\n      data-slice-type={slice.slice_type}\n      data-slice-variation={slice.variation}\n    >\n      Placeholder component for carousel (variation: {slice.variation}) slices.\n      <br />\n      <strong>You can edit this slice directly in your code editor.</strong>\n      {/**\n       * 💡 Use the Prismic MCP server with your code editor\n       * 📚 Docs: https://prismic.io/docs/ai#code-with-prismics-mcp-server\n       */}\n    </section>\n  );\n};\n\nexport default Carousel;\n"],"names":[],"mappings":";;;;;;AASA;;CAEC,GACD,MAAM,WAA8B,CAAC,EAAE,KAAK,EAAE;IAC5C,qBACE,8OAAC;QACC,mBAAiB,MAAM,UAAU;QACjC,wBAAsB,MAAM,SAAS;;YACtC;YACiD,MAAM,SAAS;YAAC;0BAChE,8OAAC;;;;;0BACD,8OAAC;0BAAO;;;;;;;;;;;;AAOd;uCAEe","debugId":null}}]
+}

@@ -1,0 +1,20 @@
+{
+  "[project]/node_modules/@react-three/drei/index.js [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/node_modules/@react-three/drei/index.js [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_a488f681._.js",
+      "static/chunks/node_modules_@react-three_drei_web_5a27c5ec._.js",
+      "static/chunks/node_modules_@react-three_drei_core_f3d0a11a._.js",
+      "static/chunks/node_modules_@react-three_drei_68bbb778._.js",
+      "static/chunks/node_modules_maath_dist_759bcd61._.js",
+      "static/chunks/node_modules_three-stdlib_29371386._.js",
+      "static/chunks/node_modules_troika-three-text_dist_troika-three-text_esm_94005891.js",
+      "static/chunks/node_modules_hls_js_dist_hls_mjs_3305f6ee._.js",
+      "static/chunks/node_modules_three-mesh-bvh_src_46ae99d0._.js",
+      "static/chunks/node_modules_92087e31._.js",
+      "static/chunks/node_modules_@react-three_drei_index_7437fb3d.js",
+      "static/chunks/node_modules_@mediapipe_tasks-vision_vision_bundle_mjs_86b95c36._.js",
+      "static/chunks/node_modules_@mediapipe_tasks-vision_vision_bundle_mjs_5f43f777._.js"
+    ]
+  }
+}

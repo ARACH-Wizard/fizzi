@@ -1,0 +1,26 @@
+/* [project]/src/app/alpino_13ab6d41.module.css [app-client] (css) */
+@font-face {
+  font-family: alpino;
+  src: url("../media/Alpino_Variable-s.p.15b71712.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: alpino Fallback;
+  src: local(Arial);
+  ascent-override: 102.69%;
+  descent-override: 30.81%;
+  line-gap-override: 9.24%;
+  size-adjust: 97.38%;
+}
+
+.alpino_13ab6d41-module__H-ag8a__className {
+  font-family: alpino, alpino Fallback;
+}
+
+.alpino_13ab6d41-module__H-ag8a__variable {
+  --font-alpino: "alpino", "alpino Fallback";
+}
+
+/*# sourceMappingURL=src_app_alpino_13ab6d41_module_css_bad6b30c._.single.css.map*/
